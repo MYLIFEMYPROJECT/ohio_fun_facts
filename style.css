@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  border-bottom: 3px solid #b31b1b;
+  padding-bottom: 10px;
+}
+
+h1 {
+  color: #b31b1b;
+}
+
+.tagline {
+  color: #666;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.fact-title {
+  font-weight: normal;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #888;
+}
